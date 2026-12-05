@@ -16,7 +16,7 @@ const PRODUCTS = [
       'Vật liệu hoàn thiện tường và trần sinh thái 100% từ san hô hóa thạch Yonaguni và đá Danto, chủ động cân bằng độ ẩm, phân hủy TVOC và bảo vệ không gian kín khỏi nấm mốc.',
     description:
       'Kirara là dòng vật liệu phủ hoàn thiện nội thất cao cấp của Nhật Bản được chế tác từ san hô hóa thạch tự nhiên đảo Yonaguni kết hợp cùng khoáng đá Danto tỉnh Aichi. Cấu trúc vi lỗ rỗng tự nhiên giúp bức tường "biết thở", hấp thụ độ ẩm dư thừa trong mùa mưa nồm, khử mùi sinh hoạt, phân hủy khí độc Formaldehyde/TVOC và đạt chuẩn không cháy NM-4781.',
-    image: '/src/assets/images/product_kirara_material_1796023539993.jpg',
+    image: 'src/assets/images/product_kirara_material_1796023539993.jpg',
     visualType: 'photo',
     featured: true,
     keyMetrics: [
@@ -48,7 +48,7 @@ const PRODUCTS = [
       'Dung dịch khoáng chất sinh học dạng phun mịn giúp trung hòa tận gốc mùi khó chịu và diệt khuẩn không khí đạt 99,9%, không gây kích ứng và không để lại hương liệu hóa học.',
     description:
       'Kirara Liquid ứng dụng công nghệ khoáng tự nhiên từ Nhật Bản giúp phân rã phân tử gây mùi (mùi nội thất mới, khói thuốc, ẩm mốc, mùi thực phẩm, thú cưng) thay vì che lấp bằng hương liệu. Sản phẩm an toàn khi sử dụng thường xuyên tại phòng khám, khoang ô tô, phòng ngủ và khu vực có trẻ nhỏ.',
-    image: '/src/assets/images/product_kirara_liquid_1796023541118.jpg',
+    image: 'src/assets/images/product_kirara_liquid_1796023541118.jpg',
     visualType: 'photo',
     featured: false,
     keyMetrics: [
@@ -78,7 +78,7 @@ const PRODUCTS = [
       'Giải pháp công nghệ Nhật Bản thẩm thấu sâu vào lớp tường, phá vỡ màng bảo vệ tế bào nấm mốc và vi khuẩn (khử trùng 99,9%), kéo dài thời gian bảo vệ bề mặt.',
     description:
       'Khác với các chất tẩy rửa thông thường chỉ làm mờ vết mốc trên bề mặt, G.K.O tác động trực tiếp vào rễ và lớp vỏ bảo vệ của bào tử nấm mốc ẩn sâu trong kết cấu tường, trần thạch cao và khu vực ẩm ướt. Là bước xử lý nền lý tưởng trước khi hoàn thiện bằng vật liệu Kirara hoặc bảo trì công trình hiện hữu.',
-    image: '/src/assets/images/product_gko_mold_1796023542992.jpg',
+    image: 'src/assets/images/product_gko_mold_1796023542992.jpg',
     visualType: 'photo',
     featured: false,
     keyMetrics: [

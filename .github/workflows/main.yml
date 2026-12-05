@@ -1,4 +1,4 @@
-# Build the Vite app and deploy to GitHub Pages (project site /HarianDesign/).
+# Build the Vite app and deploy to GitHub Pages (project site /GensenDesign/).
 name: Deploy GitHub Pages
 
 on:
@@ -30,7 +30,7 @@ jobs:
 
       - name: Install dependencies
         # typescript@7 currently peers against older tooling; legacy peers keep CI green.
-        run: npm install --legacy-peer-deps
+        run: npm ci --legacy-peer-deps
 
       - name: Build static site
         run: npm run build
