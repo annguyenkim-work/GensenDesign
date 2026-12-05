@@ -4,6 +4,8 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // Relative base so the site works under a GitHub Pages project path (/GensenDesign/).
+    base: './',
     build: {
       rollupOptions: {
         input: {
