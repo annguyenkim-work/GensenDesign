@@ -1,0 +1,8 @@
+{
+  "name": "Gensen Global — Giải Pháp Không Gian Sống Chuẩn Nhật Bản",
+  "description": "Công ty Cổ phần Gensen Global cung cấp vật liệu hoàn thiện nội thất sinh thái Kirara, dung dịch khử mùi làm sạch không khí Kirara Liquid và giải pháp xử lý nấm mốc G.K.O nhập khẩu chính hãng từ Nhật Bản đạt chứng nhận F☆☆☆☆, MLIT NM-4781 và JIS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
